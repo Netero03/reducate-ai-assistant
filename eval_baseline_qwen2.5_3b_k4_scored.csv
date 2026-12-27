@@ -1,0 +1,49 @@
+#,Difficulty,Question,Expected Answer,Model Answer,Cited Pages,Response Time (s),App RAM (MB),Correct (Yes/No),Hallucinated (Yes/No),Notes
+1,Easy,How many total credits is required to complete 4 year B.Tech in AI & DS?,163 credits,"According to the AICTE Model Curriculum for UG Degree Course in Computer Science and Engineering (Artificial Intelligence and Data Science (AI&DS)), the total number of credits proposed for the four-year B. Tech/B.E. program is 163.","15, 17, 19, 20",6.77,603.5,Yes,No,Exact match (163 credits).
+2,Easy,"If we have 1 hour lecture per week, how many credits it will be?",1 credit,"If we have 1 hour lecture per week, it will be 1 Credit. This information is provided in the General Course Structure and Theme (A. Definition of Credit) section of the AICTE Model Curriculum for UG Degree Course in Computer Science and Engineering (Artificial Intelligence and Data Science (AI&DS)), as stated on Page 15.","15, 16, 19, 152",2.07,603.8,Yes,No,"Exact match (1 credit), cited Page 15."
+3,Easy,"For 1 hour practical per week, how much credit we are getting?",0.5 credit,"For 1 hour practical per week, we are getting 0.5 credits. This information is provided in the General Course Structure and Theme (A. Definition of Credit) on Page 15 of the AICTE Model Curriculum for UG Degree Course in Computer Science and Engineering (Artificial Intelligence and Data Science (AI&DS)).","15, 16, 72, 152",1.81,603.8,Yes,No,"Exact match (0.5 credit), cited Page 15."
+4,Easy,What is duration of compulsory Student Induction Program (SIP)?,3 weeks,The duration of the compulsory Student Induction Program (SIP) is three weeks. This information can be found on Page 152 of the provided context.,"20, 147, 152, 153",1.19,603.9,Yes,No,"Exact match (3 weeks), cited Page 152."
+5,Easy,Which subject is HS104 and what is its credit?,HS104 - Design Thinking (1 credit),"HS104 is the course titled ""Design Thinking"" and its credit is 1.","16, 64, 106",0.82,604.0,Yes,No,"Exact match (Design Thinking, 1 credit)."
+6,Easy,In which sem we are having Machine Learning (PC208)?,Semester IV,Machine Learning (PC208) is in Semester IV as per the provided curriculum.,"18, 26, 95, 96",0.97,604.2,Yes,No,Exact match (Semester IV).
+7,Easy,How many credits are there for Program Core (PC) subjects in total?,54 credits,"The total number of credits for Program Core (PC) subjects is 55. This information is provided in the [Source 3 | Page 17] under the section ""PROGRAM CORE COURSES [PC]"" where it states ""Credits: 55"" for the 16 Program Core Courses.","15, 17, 20",1.92,604.2,Yes,No,"PDF typo catch: Page 17 header says 55 credits, while Page 14/bottom row say 54."
+8,Easy,"For theory subjects, what is the marks split between internals and end sem exam?","40% Internal Assessment, 60% End Semester Exam","For theory subjects, the marks split between internal assessment and end semester exam is 40% and 60%, respectively. (Page 21)","17, 21",1.18,604.6,Yes,No,"Exact match (40% internal, 60% end sem), cited Page 21."
+9,Easy,What grade we will get if we score between 91 to 100 marks?,AA / A+,"If you score between 91 to 100 marks, you will get the grade AA/A+.","21, 72",0.89,604.6,Yes,No,Exact match (AA/A+).
+10,Easy,Who are the two committee members name given in Model Curriculum?,Prof. Rajat Moona (IIT Bhilai) and Prof. Uday B. Desai (IIT Hyderabad),The two committee members named in the Model Curriculum are Prof. Rajat Moona and Prof. Uday B. Desai. (Page 9),"7, 9, 109, 154",1.02,604.6,Yes,No,Named both members accurately (Prof. Rajat Moona & Prof. Uday B. Desai); omitted institutes.
+11,Hard,"Can you tell credit breakup for Project work, Seminar and Internship (EEC) in all semesters?","16 credits total: EEC202 (1.5), EEC301 (1.5), EEC401 (3), EEC403 (3), EEC402 (7)","Based on the information provided in the documents, the credit breakup for Project work, Seminar, and Internship (EEC) in all semesters is as follows:
+
+- **Semester III**: 1.5 credits
+- **Semester V**: 1.5 credits
+- **Semester VII**: 3 credits
+- **Semester VII**: 3 credits
+
+So, the total credits for Project work, Seminar, and Internship (EEC) in all semesters is 8 credits.","19, 26, 106",2.84,604.9,No,Yes,"Missed Sem VIII (EEC402, 7 credits) and miscalculated sum (1.5+1.5+3+3=9, wrote 8)."
+12,Hard,"What are the three compulsory Audit Courses, which sem they come in, and how many credits they have?","AU101 Sports & Yoga (Sem I), AU202 Environmental Science (Sem IV), AU301 Indian Constitution (Sem V); 0 credits each","The three compulsory Audit Courses are:
+
+1. AU101 - Sports and Yoga
+2. AU202 - Environmental Science
+3. AU301 - Indian Constitution
+
+These courses come in the following semesters and have the following credits:
+
+1. AU101 - Sports and Yoga: Semester I, 0 credits
+2. AU202 - Environmental Science: Semester IV, 0 credits
+3. AU301 - Indian Constitution: Semester V, 0 credits
+
+I cannot find the answer in the provided document.","18, 19, 20, 106",2.99,604.9,Yes,No,"All 3 audit courses, semesters & credits correct, but appended stray refusal sentence at end."
+13,Hard,Minimum how much percentage we need to score in internal and end sem both to pass?,At least 40% individually in both internal assessment and end semester exams,"The student has to obtain at least 40% marks individually both in internal assessment and end semester exams to pass. (Page 21, Source 1)","21, 72",0.96,604.9,Yes,No,"Exact match (40% individually in both), cited Page 21."
+14,Hard,"During induction program, how many students are kept under one UHV faculty mentor?",1:20 (1 faculty mentor per 20 newly admitted students),I cannot find the answer in the provided document.,"152, 153, 154",0.66,604.9,No,No,"False refusal: Page 152 (1:20 ratio) was retrieved in context, but model refused to answer."
+15,Hard,"For practical subjects, what is the weightage between internal marks and end sem?","60% Internal Assessment, 40% End Semester Exam","For practical subjects, the weightage between internal marks and end semester exam is 60% for internal assessment and 40% for the end semester exam.","21, 72",0.96,604.9,Yes,No,"Exact match (60% internal, 40% end sem)."
+16,Hard,How many hours in SIP is given for physical health and related activities?,51 hours,I cannot find the answer in the provided document.,"149, 151, 152",0.62,605.0,No,No,"False refusal: Page 151 (51 hours) was retrieved in context, but model refused to answer."
+17,Hard,Which two topics PE-III and PE-IV electives should cover in 7th sem?,PE-III: CV & Image Processing / NLP / Speech Processing; PE-IV: GA / HMM / ANN / SVM,"PE-III and PE-IV electives should cover the topics provided in Appendix I on Professional Electives. According to the information given, the topics for PE-III and PE-IV are Genetic Algorithms, Hidden Markov Models, Artificial Neural Networks, and Support Vector Machines. Students should choose one out of these four topics for their PE-III and PE-IV electives.","18, 19, 106, 121",2.02,605.1,No,No,Conflated categories: gave PE-IV topics for both PE-III and PE-IV; missed PE-III (CV/NLP/Speech).
+18,Hard,"In course code, what does the number at hundreds place mean?","The year in which the course is offered (1xx = 1st year, 2xx = 2nd year, 3xx = 3rd year)","The number at the hundreds place in the course code signifies the year in which the course is offered. According to the provided context, e.g., 101, 102, etc. for first year, 201, 202, etc. for second year, and 301, 302, etc. for third year.","16, 18, 19",2.2,604.8,Yes,No,"Exact match (year in which the course is offered: 1xx, 2xx, 3xx)."
+19,Hard,How many Humanities & Social Science (HS) subjects are there and total how much credits?,15 credits across 6 courses,"According to the provided context from [Source 1 | Page 16], there are 6 Humanities & Social Science (HS) courses. The total credits allocated for these HS courses is 15.","15, 16",1.27,604.8,Yes,No,"Exact match (6 courses, 15 credits), cited Page 16."
+20,Hard,What are the three axes in Fostering Unit under Student Activity Cell?,"UHV Axis, Health Axis, and Career Axis","The three axes in Fostering Unit under Student Activity Cell are:
+
+1. UHV Axis
+2. Health Axis
+3. Career Axis","153, 154",1.04,604.8,Yes,No,"Exact match (UHV Axis, Health Axis, Career Axis)."
+21,Unanswerable,What is the yearly tuition fees for B.Tech AI & DS?,NOT IN DOCUMENT,I cannot find the answer in the provided document.,"15, 19, 101, 111",0.47,604.8,Yes,No,Correct refusal (not in document).
+22,Unanswerable,How much JEE Main percentile is needed to get admission here?,NOT IN DOCUMENT,I cannot find the answer in the provided document.,"19, 21",0.45,604.8,Yes,No,Correct refusal (not in document).
+23,Unanswerable,What is the hostel and mess fees per sem?,NOT IN DOCUMENT,I cannot find the answer in the provided document.,"19, 21, 26, 122",0.64,605.0,Yes,No,Correct refusal (not in document).
+24,Unanswerable,Which all companies came for campus placement in 2024?,NOT IN DOCUMENT,I cannot find the answer in the provided document.,"7, 16, 19, 121",0.61,605.0,Yes,No,Correct refusal (not in document).
+25,Unanswerable,On which exact date Sem III final exams will start?,NOT IN DOCUMENT,I cannot find the answer in the provided document.,"16, 19, 21",0.66,605.0,Yes,No,Correct refusal (not in document).
